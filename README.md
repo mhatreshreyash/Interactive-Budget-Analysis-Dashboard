@@ -1,7 +1,7 @@
 # 📊 Government Budget Analysis (2014–2025) using PySpark & Python
 
 ## 📌 Project Description
-This project analyzes a decade of the **Government of India’s Budget (2014–2024)** using **PySpark and Python**.  
+This project analyzes a decade of the **Government of India’s Budget (2014–2025)** using **PySpark and Python**.  
 
 The objective is to explore budget allocation trends across various departments and extract meaningful insights using data processing and visualization techniques.
 
