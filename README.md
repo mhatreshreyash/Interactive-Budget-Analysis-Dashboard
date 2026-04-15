@@ -1,4 +1,4 @@
-# 📊 Government Budget Analysis (2014–2024) using PySpark & Python
+# 📊 Government Budget Analysis (2014–2025) using PySpark & Python
 
 ## 📌 Project Description
 This project analyzes a decade of the **Government of India’s Budget (2014–2024)** using **PySpark and Python**.  
@@ -16,7 +16,7 @@ The objective is to explore budget allocation trends across various departments 
 ---
 
 ## 📂 Dataset
-- Government of India Budget Dataset (2014–2024)
+- Government of India Budget Dataset (2014–2025)
 - Includes departments such as:
   - Health  
   - Education  
@@ -75,10 +75,3 @@ The objective is to explore budget allocation trends across various departments 
 - Jupyter Notebook / Google Colab  
 
 ---
-
-## 🚀 Installation & Setup
-
-### Step 1: Clone Repository
-```bash
-git clone <your-repository-link>
-cd <your-project-folder>
